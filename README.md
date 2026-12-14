@@ -1,4 +1,4 @@
-# Domestic Box Office Estimator 🎬
+# Domestic Box Office Estimator 
 
 A linear regression project that estimates a film's **domestic (US and Canada) box office earnings** before it opens, using only details known before release. Each estimate comes with an **honest range** based on how wrong the model has been on films it never saw.
 
